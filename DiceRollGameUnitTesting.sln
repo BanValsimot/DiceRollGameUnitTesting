@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiceRollGameUnitTesting", "DiceRollGameUnitTesting.csproj", "{AADD8FEE-480D-22FF-F5D3-7CBB0E570271}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiceRollGameTests", "..\GuessingGameTests\DiceRollGameTests.csproj", "{C605613C-6A04-48D5-A19C-70F6371726E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AADD8FEE-480D-22FF-F5D3-7CBB0E570271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AADD8FEE-480D-22FF-F5D3-7CBB0E570271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AADD8FEE-480D-22FF-F5D3-7CBB0E570271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AADD8FEE-480D-22FF-F5D3-7CBB0E570271}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C605613C-6A04-48D5-A19C-70F6371726E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C605613C-6A04-48D5-A19C-70F6371726E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C605613C-6A04-48D5-A19C-70F6371726E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C605613C-6A04-48D5-A19C-70F6371726E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7FD8493-E7CB-4EFD-BBF7-D4B16C33AB3F}
+	EndGlobalSection
+EndGlobal
